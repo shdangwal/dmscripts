@@ -35,9 +35,9 @@ main() {
     # when we select one of the 'selected' options listed in dmenu.
     if [[ -n $selected ]]; then
         # Piping No/Yes into dmenu as a safety measure, in case you
-        answer="$(echo -e "No\nYes" | ${MENU} "Kill $selected?")"
+        answer="$(echo -e "yes\nno" | ${MENU} "Kill $selected?")"
 
-        if [[ $answer == "Yes" ]]; then
+        if [[ $answer == "yes" ]]; then
             # This echo command prints everything before the first space.
             # Luke Smith has a video on why this is most efficient in this case
             # An alternative way to do it would be with awk or cut, both are less

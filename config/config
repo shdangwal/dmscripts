@@ -21,7 +21,7 @@ DMBROWSER="brave"
 DMTERM="alacritty -e"
 DMEDITOR="emacsclient -c -a emacs"
 # DMEDITOR="${DMTERM} vim"
-DMLOCKER='betterlockscreen -l blur'
+DMLOCKER='i3lock'
 
 # dmscripts will notify you if your configuration is outdated.
 # To shut it up uncomment this line.
